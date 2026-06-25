@@ -1,0 +1,18 @@
+# Ghost Mode — dependencies
+#
+# IMPORTANT: mediapipe is pinned. Recent mediapipe releases (0.10.2x+)
+# removed the legacy `mp.solutions` API (Hands, FaceDetection,
+# SelfieSegmentation) in favor of a new Task API that requires
+# separately downloaded .task model files. This project uses the
+# legacy solutions API, matching the original roadmap and the vast
+# majority of MediaPipe tutorials/examples you'll find online.
+#
+# 0.10.14 is confirmed (tested in this build) to still ship the full
+# legacy `mediapipe.python.solutions` package. If you ever want to
+# migrate to the new Task API instead, you'd swap hand_tracking.py,
+# face_tracking.py, and segmentation.py to use mp.tasks.vision and
+# download the corresponding .task model files from Google's model zoo.
+
+mediapipe==0.10.14
+opencv-python>=4.8,<5.0
+numpy>=1.24
